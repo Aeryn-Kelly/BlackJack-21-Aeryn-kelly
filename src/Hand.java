@@ -16,8 +16,8 @@ public class Hand {
     public int calculateValue() {
         int value = 0;
         int aceCount = 0;
-        for(Cards card : cards) {
-            value += card.getValue();
+        for (Cards card : cards) {
+            value += card.getRank().value;
             if (card.rank == Cards.Rank.Ace) {
                 aceCount++;
             }
@@ -25,7 +25,7 @@ public class Hand {
 
         // ask Joe about getValue
 
-        while(value > 21 && aceCount > 0) {
+        while (value > 21 && aceCount > 0) {
             value -= 10;
             aceCount--;
         }
@@ -46,5 +46,6 @@ public class Hand {
             sb.setLength(sb.length() - 2);
         }
         return sb.toString();
-     }
+    }
 }
+

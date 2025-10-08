@@ -18,7 +18,8 @@ public class Cards {
         //states factors of a rank
 
         final int value;
-        Rank(int value){
+
+        Rank(int value) {
             this.value = value;
         }
 
